@@ -1,0 +1,28 @@
+C:\Users\Luis\Documents\LinQ\bin\Debug\net9.0\LinQ.exe
+C:\Users\Luis\Documents\LinQ\bin\Debug\net9.0\LinQ.deps.json
+C:\Users\Luis\Documents\LinQ\bin\Debug\net9.0\LinQ.runtimeconfig.json
+C:\Users\Luis\Documents\LinQ\bin\Debug\net9.0\LinQ.dll
+C:\Users\Luis\Documents\LinQ\bin\Debug\net9.0\LinQ.pdb
+C:\Users\Luis\Documents\LinQ\obj\Debug\net9.0\LinQ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Luis\Documents\LinQ\obj\Debug\net9.0\LinQ.AssemblyInfoInputs.cache
+C:\Users\Luis\Documents\LinQ\obj\Debug\net9.0\LinQ.AssemblyInfo.cs
+C:\Users\Luis\Documents\LinQ\obj\Debug\net9.0\LinQ.csproj.CoreCompileInputs.cache
+C:\Users\Luis\Documents\LinQ\obj\Debug\net9.0\LinQ.dll
+C:\Users\Luis\Documents\LinQ\obj\Debug\net9.0\refint\LinQ.dll
+C:\Users\Luis\Documents\LinQ\obj\Debug\net9.0\LinQ.pdb
+C:\Users\Luis\Documents\LinQ\obj\Debug\net9.0\LinQ.genruntimeconfig.cache
+C:\Users\Luis\Documents\LinQ\obj\Debug\net9.0\ref\LinQ.dll
+C:\Users\Luis\Documents\Microsoft Visual Studio Code\SoftIV_Linq_Clases1-16\bin\Debug\net9.0\LinQ.exe
+C:\Users\Luis\Documents\Microsoft Visual Studio Code\SoftIV_Linq_Clases1-16\bin\Debug\net9.0\LinQ.deps.json
+C:\Users\Luis\Documents\Microsoft Visual Studio Code\SoftIV_Linq_Clases1-16\bin\Debug\net9.0\LinQ.runtimeconfig.json
+C:\Users\Luis\Documents\Microsoft Visual Studio Code\SoftIV_Linq_Clases1-16\bin\Debug\net9.0\LinQ.dll
+C:\Users\Luis\Documents\Microsoft Visual Studio Code\SoftIV_Linq_Clases1-16\bin\Debug\net9.0\LinQ.pdb
+C:\Users\Luis\Documents\Microsoft Visual Studio Code\SoftIV_Linq_Clases1-16\obj\Debug\net9.0\LinQ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Luis\Documents\Microsoft Visual Studio Code\SoftIV_Linq_Clases1-16\obj\Debug\net9.0\LinQ.AssemblyInfoInputs.cache
+C:\Users\Luis\Documents\Microsoft Visual Studio Code\SoftIV_Linq_Clases1-16\obj\Debug\net9.0\LinQ.AssemblyInfo.cs
+C:\Users\Luis\Documents\Microsoft Visual Studio Code\SoftIV_Linq_Clases1-16\obj\Debug\net9.0\LinQ.csproj.CoreCompileInputs.cache
+C:\Users\Luis\Documents\Microsoft Visual Studio Code\SoftIV_Linq_Clases1-16\obj\Debug\net9.0\LinQ.dll
+C:\Users\Luis\Documents\Microsoft Visual Studio Code\SoftIV_Linq_Clases1-16\obj\Debug\net9.0\refint\LinQ.dll
+C:\Users\Luis\Documents\Microsoft Visual Studio Code\SoftIV_Linq_Clases1-16\obj\Debug\net9.0\LinQ.pdb
+C:\Users\Luis\Documents\Microsoft Visual Studio Code\SoftIV_Linq_Clases1-16\obj\Debug\net9.0\LinQ.genruntimeconfig.cache
+C:\Users\Luis\Documents\Microsoft Visual Studio Code\SoftIV_Linq_Clases1-16\obj\Debug\net9.0\ref\LinQ.dll
